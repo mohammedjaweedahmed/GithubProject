@@ -502,3 +502,21 @@ Clues, all known at the decision time:
 Models: a simple linear one and a decision tree one, both predicting the next hour's move. The better one is picked inside the training years only, by predicting each later block of years from earlier ones. The settings are fixed in advance. It trades only its strongest 10% of predictions, with the cutoff also taken from the training years.
 
 Pass mark, judged once: at least 100 trades over 20 days, 95% range (whole days resampled) above zero after costs, and a better average than always buying at the same moments. Entry 16 minutes late, MU alone and the result without the three added groups are shown for information only and cannot turn a fail into a pass.
+
+## Test 16 results: the learning model failed, 2026-12-23
+
+Trained on 39,078 moments from 325 days (January 2016 plan, first usable day April 2016, to July 2025). The decision tree model was chosen on the training years. Checks: spoiling all later prices changed no clue on 108 moments, and a planted weak pattern was found.
+
+| | Trades | Days | Won | Avg after costs | 95% range |
+|---|---|---|---|---|---|
+| Training years, linear | 1,502 | 99 | 48% | -0.030% | -0.136 to +0.103% |
+| Training years, trees (chosen) | 1,502 | 145 | 47% | -0.009% | -0.128 to +0.111% |
+| **Unseen, Aug 2025 to Nov 9, 2026** | **389** | **87** | **47%** | **-0.064%** | **-0.267 to +0.128%** |
+| Always buying at the same moments | 389 | 87 | 46% | -0.128% | -0.319 to +0.068% |
+| 16 minutes late | 389 | 87 | 49% | -0.040% | -0.216 to +0.122% |
+| MU only | 188 | 84 | 49% | -0.039% | -0.267 to +0.184% |
+| Without chip, rate and inflation clues | 177 | 52 | 47% | -0.056% | -0.331 to +0.253% |
+
+Verdict: fail. Before costs it averaged -0.004%, so it had no skill on new days. The link between its predictions and what happened was 0.003 (1 would be perfect). It leaned on the market, chip fund and rate clues more than most others, but they did not make it profitable: in the training years they helped the tree model and hurt the linear one.
+
+Limits: trained on every 7th day, not every day. Two of the 10 extra stocks (LRCX, KLAC) had many thin days left out. The 2 year Treasury yield was not used, only the 10 year and the Fed's rate. Chip demand is measured by the chip fund's price, not by orders. The range is wide, so this rules out a large edge, not a very small one.
