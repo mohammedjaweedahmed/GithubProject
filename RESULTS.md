@@ -266,3 +266,18 @@ Trading rules, after costs:
 None passed. Rule B is also short of 100 trades. Against SPY, B's 20 day result falls to +0.147%, so most of it was the market rising.
 
 When sales growth, its acceleration, operating margin and net income all improved (66 reports), the stock gapped up only 36 times.
+
+## Test 10 plan: adding analyst forecasts, written before downloading them, 2026-12-23
+
+Forecasts come from Alpha Vantage. Same 143 reports, prices, holds and costs as Test 9. The forecast numbers themselves are not stored in this repo.
+
+Figures: sales surprise (SEC sales against the forecast, in percent), profit surprise (earnings per share against the forecast, in percent), and both again after subtracting the company's own average surprise over its previous 4 reports, because many companies beat almost every time.
+
+Each is compared with the overnight gap and the later moves against SPY, 16 comparisons in all, so about one may look meaningful by luck. All four together are also fitted to the overnight gap to see how much of it they explain.
+
+Rules, entry at the open after the report, hold 1, 5 or 20 days:
+
+C. Buy when sales and profit both beat, short when both miss.
+D. Buy when both beat but the stock still gaps down 3% or more.
+
+Pass mark as before: at least 100 trades and 95% ranges above zero. D cannot reach 100 trades, so it can only be a lead.
