@@ -558,3 +558,11 @@ SPY, bought at the open on any day, 2016 to November 9, 2026: same day won 49%, 
 Verdict: no logic passed at any holding time. The profit came from being in a rising market. Ten trading days is the shortest hold where buying these stocks on any day had a 95% range above zero in the check years. Chip demand is the best lead: it had the largest edge in both periods at 40 days and longer, but its range still includes zero and chip stocks boomed in these years.
 
 Limits: long holds overlap, so there are few truly separate 120 and 250 day periods, and those ranges are less reliable. The market mostly rose in this period. The 71 companies are today's large ones, which flatters every profit figure except the edge.
+
+## Test 18 plan: chip demand on paper, written before the first check, 2026-12-23
+
+Rule, unchanged from Test 17: when the chip fund SMH has gained more than SPY over the last 60 trading days, buy MU, NVDA, AMD, AVGO, INTC, QCOM, TXN, LRCX, AMAT, KLAC and MCHP in equal amounts at the next open and sell at the open 60 trading days later. 0.03% cost per side. Paper only, no orders.
+
+First check on December 22, 2026 prices, then once a month on the 4th, using the latest close. Months when the signal is off are recorded and graded the same way, as a comparison. Prices include dividends.
+
+Judged once, after 24 finished checks (about March 2029) with at least 6 signal months and 6 no signal months. Pass: the signal months beat SPY with a 95% range above zero (resampled in blocks of 3 checks, because the holds overlap), and they beat SPY by more than the no signal months did. If there are too few of either kind, the result is "not enough checks". Early results are shown but prove nothing. No rule or stock changes before then.

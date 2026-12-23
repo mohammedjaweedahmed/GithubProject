@@ -35,6 +35,8 @@ The owner is interested in MU, including options. He wants direct, copy and past
 | `gex_log.py`, `test_gex_log.py` | Daily forward test of Edge GEX Lab's trade ideas on 11 stocks (Test 15), and its tests. Stops if its rules change |
 | `gex_ideas.csv`, `gex_trades.csv` | Its ideas and graded trades. Never edit past rows by hand |
 | `market_days.csv` | Trading days and closing times to April 30, 2027, used by `gex_log.py` |
+| `chip_log.py`, `test_chip_log.py` | Monthly paper log for the chip demand idea (Test 18), and its tests |
+| `chip_checks.csv`, `chip_results.csv` | Its monthly signals and finished results. Never edit past rows by hand |
 | `RESULTS.md` | Every test so far, plans first, losers included |
 
 ## Commands
