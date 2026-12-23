@@ -410,3 +410,21 @@ Rule 4a01b4, unchanged, with the same costs and the same grading. `paper_log.py`
 First day: December 23, 2026. Each evening after the close, that day's 1 minute prices are graded and added to `paper_log.csv`. Days with missing minutes are retried, and logged days are never changed.
 
 Judged once, at the first evening with at least 100 finished trades and at least 20 days with trades. Pass mark: 95% range above zero after costs. The numbers on the way there are progress, not results. If it fails, the rule is dropped.
+
+## Test 14 plan: one hour day trading rules on a full year, written before any result, 2026-12-23
+
+The owner wants trades of one hour at most. All rules use the script's own grading: entry at the next bar, stop 4 x ATR, target 1.5 x the stop, out after 60 minutes or at the close, at most 3 trades a day per stock, one at a time, none before 10:00, 0.03% cost per side.
+
+Part 1. The current MU rule 4a01b4, unchanged, on MU from August 2025 to July 2026. It has never been run on those days. Pass mark: 95% range above zero. The same rule on the other 10 stocks is shown as support only.
+
+Part 2. Seven other rules on the 11 stocks. "Usual range" is the average daily high to low of the previous 14 days.
+
+B. Last hour: at 15:00, go in the direction of the move from yesterday's close to 10:00.
+C. First hour follow: at 10:30, follow a move from the open of at least half the usual range.
+D. First hour fade: the same moment, opposite direction.
+E. Gap follow: at 10:00, gap of 1% or more and price beyond the open in the gap's direction, follow it.
+F. Gap fade: at 10:00, gap of 1% or more and price has turned back from the open, trade toward yesterday's close.
+G. Busy breakout: close beyond the day's high or low so far, with volume so far at least 1.5 x normal for that time.
+H. Stretch fade: price at least half the usual range away from VWAP, trade back toward it.
+
+Search half: August 2025 to January 2026. Only the rule with the highest lower end of its 95% range, with at least 100 trades and a positive average, goes on. Check half: February to July 2026, that one rule, once. Pass mark: 95% range above zero. If none has a positive average, nothing goes on.
