@@ -281,3 +281,15 @@ C. Buy when sales and profit both beat, short when both miss.
 D. Buy when both beat but the stock still gaps down 3% or more.
 
 Pass mark as before: at least 100 trades and 95% ranges above zero. D cannot reach 100 trades, so it can only be a lead.
+
+Data rule for Test 10, set before comparing with prices: a sales forecast is dropped when the two profit forecasts for that quarter differ by more than 5% after adjusting for 10 for 1 splits, or when the sales surprise is over 10% and larger than the profit surprise. Some rows clearly hold another quarter's numbers. Profit surprise uses the forecast recorded with the report and is kept for all 143.
+
+## Test 11 plan: fading a beat, written before fetching older prices, 2026-12-23
+
+Found by looking at Test 10 (November 2023 to December 2026): after a beat, the stock tended to fall from the open to the close. That cannot prove itself on the same data, so it is tested on older reports.
+
+Rule E: when profit beats the forecast in an after-close report, short at the next open and cover at that day's close. 0.03% cost per side. No other conditions.
+
+Data: the same 11 companies, reports from January 2016 to October 2023, not looked at before for this rule. Profit forecasts only, because sales forecasts were less reliable. One run.
+
+Pass mark: at least 100 trades, 95% range above zero after costs, and 95% range above zero against SPY. If it passes, it still needs new live days. If it fails, it is dropped.
