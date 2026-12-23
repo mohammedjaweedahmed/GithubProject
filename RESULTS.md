@@ -195,3 +195,27 @@ Period: August 1, 2025 to November 9, 2026. Same breakout rule and costs. Two qu
 
 A. Skip earnings: busy-stock breakouts without earnings reaction days. Same pass mark as Test 7.
 B. Only earnings: any breakout on an earnings reaction day. At most about 55 trades are possible, so this can only be a lead and cannot pass.
+
+## Test 7 results: busy-stock breakout failed on the unseen year, 2026-12-23
+
+| Rule, August 2025 to July 2026 | Trades | Won | Avg per trade | 95% range | Edge over opposite trade | 95% range | 16 min late |
+|---|---|---|---|---|---|---|---|
+| Busy-stock breakout | 531 | 16% | +0.051% | -0.054 to +0.165 | +0.073% | +0.002 to +0.146 | +0.019% |
+| All breakouts, no busy filter | 2287 | 17% | -0.034% | -0.082 to +0.018 | +0.016% | -0.018 to +0.050 | -0.038% |
+
+Without its 3 best trades the busy-stock breakout averaged +0.001%. Before costs it made +0.111%, so costs take about half. The direction may carry a little information, but too little to show a profit after costs. Dropped, as planned.
+
+By quarter: +0.058, +0.067, +0.124, -0.068, +0.143 (July only). By stock, MU was best (62 trades, +0.70%) and 7 of the other 10 lost money. One standout among 11 stocks is not proof.
+
+Half days were left out. Netflix is missing 67 more days before its November 2025 split, when some minutes had no trades.
+
+## Test 8 results: earnings news did not pass, 2026-12-23
+
+August 1, 2025 to November 9, 2026. Report dates checked against volume and price moves just after the close.
+
+| Rule | Trades | Won | Avg per trade | 95% range | Edge over opposite trade | 95% range | 16 min late |
+|---|---|---|---|---|---|---|---|
+| A. Busy-stock breakout, skipping earnings days | 631 | 16% | +0.053% | -0.063 to +0.190 | +0.086% | +0.015 to +0.167 | +0.004% |
+| B. Any breakout, earnings reaction days only | 52 | 21% | +0.365% | -0.041 to +0.868 | +0.137% | -0.193 to +0.467 | +0.062% |
+
+A failed. B is a lead only: 52 trades, +0.073% without its 3 best, and it made +0.487% up to July 2026 but -0.089% after. Alpaca's news headlines were not tested because the feed starts on April 29, 2026.
