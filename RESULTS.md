@@ -90,3 +90,23 @@ Pass mark, fixed first: at least 100 trades, 95% range above zero, and 95% range
 | All four together | 731 | 46% | -0.107% | -0.700 to +0.449% | +0.015% | -0.621 to +0.604% |
 
 An ordinary day averaged +0.383% long and -0.581% short. Short borrowing costs are not included. Not run on the last 30% of days (September 2023 onward).
+
+## Test 5: 30-minute breakout on 10 more stocks. Failed, 2026-12-23
+
+The breakout from Test 2, unchanged, with the same stops, targets, costs and dates (August 3 to November 9). Pass mark, fixed first: all 10 stocks combined, without MU, must have a 95% range entirely above zero after costs. No missing minutes.
+
+| Stock | Trades | Won | Avg per trade | 95% range |
+|---|---|---|---|---|
+| AAPL | 122 | 39% | -0.043% | -0.104 to +0.019% |
+| NVDA | 133 | 44% | -0.048% | -0.132 to +0.050% |
+| TSLA | 116 | 45% | +0.003% | -0.109 to +0.121% |
+| AMD | 125 | 38% | -0.092% | -0.238 to +0.059% |
+| AMZN | 113 | 42% | -0.024% | -0.110 to +0.069% |
+| MSFT | 122 | 40% | -0.097% | -0.166 to -0.024% |
+| META | 123 | 37% | -0.139% | -0.235 to -0.035% |
+| GOOGL | 129 | 43% | -0.038% | -0.108 to +0.047% |
+| NFLX | 125 | 42% | -0.017% | -0.089 to +0.056% |
+| AVGO | 135 | 44% | -0.046% | -0.136 to +0.061% |
+| All 10 | 1243 | 41% | -0.054% | -0.091 to -0.011% |
+
+Before costs the average was +0.006%, so the signal has almost no edge to begin with. Entered 16 minutes late: -0.064% (-0.092 to -0.037%). MU's +0.051% in Test 2 was most likely luck. Not run on the last 30% of days.
