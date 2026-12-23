@@ -219,3 +219,18 @@ August 1, 2025 to November 9, 2026. Report dates checked against volume and pric
 | B. Any breakout, earnings reaction days only | 52 | 21% | +0.365% | -0.041 to +0.868 | +0.137% | -0.193 to +0.467 | +0.062% |
 
 A failed. B is a lead only: 52 trades, +0.073% without its 3 best, and it made +0.487% up to July 2026 but -0.089% after. Alpaca's news headlines were not tested because the feed starts on April 29, 2026.
+
+## Test 9 plan: three years of quarterly reports, written before comparing with prices
+
+Source: official SEC filings for the 11 companies, reports published from November 2023 to December 2026. Figures are as first published, so later corrections are not used. The SEC does not publish analyst forecasts, so the size of the overnight gap stands in for the surprise.
+
+From each report: sales growth on a year ago, change in that growth since last quarter, sales growth on last quarter, gross margin change on a year ago, operating margin change on a year ago, net income growth on a year ago.
+
+Against: the overnight gap (cannot be traded, it happens before the open), then from the next open to that day's close, to 5 days and to 20 days later (can be traded).
+
+Two trading rules checked, 0.03% cost per side, entry at the open after the report:
+
+A. Follow the gap when it is at least 3%, hold 1, 5 or 20 days.
+B. Buy when sales growth is speeding up and operating margin is rising, short when both are falling, hold 1, 5 or 20 days.
+
+Moves are measured against SPY as well. With 6 figures and 4 price moves there are 24 comparisons, so about one will look meaningful by luck. Pass mark as before: at least 100 trades and 95% ranges above zero.
