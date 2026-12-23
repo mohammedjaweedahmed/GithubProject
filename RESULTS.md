@@ -345,3 +345,19 @@ Pass mark: at least 100 trades, 95% range above zero after costs, and 95% range 
 Also reported, not part of the pass mark: the same with costs of 0.10% per side, ordinary days for the same stocks, each half of the period, and the worst trades.
 
 Known bias: only companies that still trade today are included.
+
+## Test 12 results: fading earnings failed on 40 new companies, 2026-12-23
+
+| Short at the open after an after-close report, cover at the close | Trades | Won | Avg per trade | 95% range | Against SPY | 95% range |
+|---|---|---|---|---|---|---|
+| **The test** | 1590 | 51% | +0.008% | -0.176 to +0.186 | +0.026% | -0.149 to +0.195 |
+| Cost of 0.10% per side | 1590 | 49% | -0.132% | -0.316 to +0.046 | -0.114% | -0.289 to +0.055 |
+| January 2016 to June 2021 | 795 | 52% | +0.100% | -0.119 to +0.320 | +0.131% | -0.077 to +0.338 |
+| July 2021 to December 2026 | 795 | 49% | -0.084% | -0.377 to +0.196 | -0.079% | -0.355 to +0.186 |
+| Without the volume rule (not in the plan) | 1698 | 51% | -0.006% | -0.182 to +0.161 | +0.010% | -0.158 to +0.169 |
+
+Failed. The range tops out at +0.186%, well below the +0.379% and +0.432% seen on the first 11 companies in Test 11, so that gain does not carry over to other large companies. Shorting the same stocks on ordinary days averaged -0.099%. The worst trade lost 14.5%, and 23 of 40 companies were positive.
+
+Data: 108 reports were dropped by the volume rule, 41 were not after the close and 22 had no matching results filing. That volume rule uses the next day's volume, so it is data cleaning and could not be used live. EA stopped trading in August 2026. Before the run, the same code gave +0.368% on the 226 reports it could build for the first 11 companies, in line with Test 11.
+
+As planned, this is the last earnings trade to be tried.
