@@ -174,3 +174,15 @@ Intraday, MU plus 10 stocks, 56 days after warm-up:
 | noise | 485 | 34% | -0.029% | -0.145 to +0.094 | +0.031% | -0.085 to +0.154 | -0.035% |
 
 Nothing was run on the last 30% of days. Best lead, not proven: orb5_top3.
+
+## Test 7 plan: busy-stock breakout on an unseen year, written before any data was fetched
+
+Rule: orb5_top3 from Test 6, unchanged. Same 11 stocks (MU, AAPL, NVDA, TSLA, AMD, AMZN, MSFT, META, GOOGL, NFLX, AVGO), same 0.03% cost per side, 1-minute bars.
+
+Period: August 1, 2025 to July 31, 2026. Mid July 2025 is warm-up only. Half days and days with a missing minute are left out.
+
+Pass mark: at least 100 trades, 95% range above zero after costs, and 95% range above zero against the opposite trade. Ranges resample whole days. One run, no changes afterwards. Fail means the rule is dropped.
+
+Also reported, but not part of the pass mark: entry 16 minutes late, results without the 3 best trades, results by quarter, and all breakouts without the busy filter.
+
+Known bias: these stocks were chosen in December 2026 because they are large and heavily traded now, which may flatter the result.
