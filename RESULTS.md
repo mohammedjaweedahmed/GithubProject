@@ -72,3 +72,21 @@ Recent weakness is an up bar on at least 1.5x volume followed by a down bar. Rec
 | All four together | 42 | -0.169% (-0.381 to +0.071%) | 42 | -0.084% (-0.136 to -0.026%) |
 
 Too few trades to judge any single signal. Together they lost on both symbols. This tests one mechanical intraday version, not the book's discretionary reading of daily and weekly charts. Not run on the last 30% of days.
+
+## Test 4: the same volume and spread signals on daily charts. None passed, 2026-12-23
+
+Same signal rules as Test 3, on daily bars for 30 stocks that were already large in 2016, adjusted for splits and dividends. Entry at the next open, stop 2x average daily range, target 1.5x the stop distance, exit after 10 trading days, 0.03% cost per side. One trade per stock at a time. Ranges resample whole months.
+
+Stocks: AAPL MSFT AMZN INTC CSCO ORCL QCOM IBM TXN JPM BAC WFC GS XOM CVX JNJ PFE MRK PG KO PEP WMT MCD HD DIS NKE BA CAT GE VZ.
+
+Pass mark, fixed first: at least 100 trades, 95% range above zero, and 95% range above zero against entering the same stock and side on an ordinary day. First 70% of days only (January 2016 to early September 2023).
+
+| Signal | Trades | Won | Avg per trade | 95% range | Against an ordinary day | 95% range |
+|---|---|---|---|---|---|---|
+| Up-thrust (short) | 146 | 48% | +0.248% | -0.747 to +1.208% | +0.870% | -0.106 to +1.827% |
+| Stopping volume (long) | 129 | 37% | -1.181% | -2.644 to +0.656% | -1.584% | -3.040 to +0.247% |
+| No demand (short) | 250 | 45% | -0.250% | -0.893 to +0.383% | +0.324% | -0.312 to +0.953% |
+| Test (long) | 233 | 51% | +0.276% | -0.382 to +0.900% | -0.113% | -0.770 to +0.502% |
+| All four together | 731 | 46% | -0.107% | -0.700 to +0.449% | +0.015% | -0.621 to +0.604% |
+
+An ordinary day averaged +0.383% long and -0.581% short. Short borrowing costs are not included. Not run on the last 30% of days (September 2023 onward).
