@@ -234,3 +234,35 @@ A. Follow the gap when it is at least 3%, hold 1, 5 or 20 days.
 B. Buy when sales growth is speeding up and operating margin is rising, short when both are falling, hold 1, 5 or 20 days.
 
 Moves are measured against SPY as well. With 6 figures and 4 price moves there are 24 comparisons, so about one will look meaningful by luck. Pass mark as before: at least 100 trades and 95% ranges above zero.
+
+## Test 9 results: report figures did not predict the moves, 2026-12-23
+
+143 reports, 13 per company. Full table in `quarterly_reports.csv`. Gross profit is sales minus cost of sales where a company does not publish it.
+
+Link between each figure and the move against SPY. 0 is no link, 1 is a perfect link. Brackets are the 95% range.
+
+| Figure | Overnight gap | Open to close | 5 days | 20 days |
+|---|---|---|---|---|
+| Sales growth on a year ago | +0.03 (-0.13 to +0.19) | -0.09 (-0.26 to +0.08) | -0.16 (-0.34 to +0.03) | -0.24 (-0.41 to -0.06) |
+| Change in that growth | +0.11 (-0.06 to +0.27) | +0.11 (-0.06 to +0.28) | +0.00 (-0.18 to +0.19) | -0.02 (-0.20 to +0.15) |
+| Sales growth on last quarter | -0.03 (-0.19 to +0.12) | +0.02 (-0.17 to +0.20) | -0.10 (-0.27 to +0.07) | -0.22 (-0.38 to -0.06) |
+| Gross margin change | +0.03 (-0.15 to +0.20) | +0.12 (-0.06 to +0.29) | +0.01 (-0.16 to +0.20) | +0.04 (-0.14 to +0.22) |
+| Operating margin change | +0.10 (-0.09 to +0.28) | +0.08 (-0.09 to +0.25) | +0.01 (-0.17 to +0.19) | -0.08 (-0.26 to +0.09) |
+| Net income growth | +0.12 (-0.05 to +0.29) | +0.00 (-0.19 to +0.18) | -0.07 (-0.26 to +0.11) | -0.15 (-0.33 to +0.03) |
+
+Two of 24 ranges exclude zero, both for fast growers lagging over 20 days. The two figures overlap, and about one was expected by luck, so this is not evidence of a rule.
+
+Trading rules, after costs:
+
+| Rule | Hold | Trades | Won | Avg per trade | 95% range |
+|---|---|---|---|---|---|
+| A. Follow a gap of 3% or more | 1 day | 107 | 49% | -0.227% | -0.791 to +0.323 |
+| A | 5 days | 106 | 57% | +0.285% | -0.849 to +1.427 |
+| A | 20 days | 106 | 54% | +1.708% | -0.638 to +4.198 |
+| B. Trade with improving or worsening figures | 1 day | 92 | 45% | -0.028% | -0.732 to +0.684 |
+| B | 5 days | 92 | 58% | +0.148% | -1.353 to +1.518 |
+| B | 20 days | 91 | 53% | +1.923% | -0.690 to +4.386 |
+
+None passed. Rule B is also short of 100 trades. Against SPY, B's 20 day result falls to +0.147%, so most of it was the market rising.
+
+When sales growth, its acceleration, operating margin and net income all improved (66 reports), the stock gapped up only 36 times.
