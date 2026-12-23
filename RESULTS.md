@@ -110,3 +110,32 @@ The breakout from Test 2, unchanged, with the same stops, targets, costs and dat
 | All 10 | 1243 | 41% | -0.054% | -0.091 to -0.011% |
 
 Before costs the average was +0.006%, so the signal has almost no edge to begin with. Entered 16 minutes late: -0.064% (-0.092 to -0.037%). MU's +0.051% in Test 2 was most likely luck. Not run on the last 30% of days.
+
+## Test 6 plan: 17 ideas from forums and research, written before any result, 2026-12-23
+
+Sources read: QuantConnect forum (2 threads), an MQL5 replication, StockCharts, Trading Time Machine, Backtrex, Alpha Algo. The two original papers could not be opened, so their rules come from these write-ups and search summaries.
+
+Daily, 30 stocks from Test 4, January 2016 to early September 2023, entry at next open, no stop unless stated:
+
+1. rsi10: RSI(2) under 10 and close above 200-day average. Exit after a close above the 5-day average.
+2. rsi5: same with RSI(2) under 5.
+3. rsi10_stop: rsi10 with a stop 2x average daily range below entry.
+4. rsi10_5day: rsi10 but always exit after 5 days.
+5. rsi10_calm: rsi10 only when 20-day market volatility is below its one year median (SPY).
+6. rsi10_mktup: rsi10 only when SPY is above its 200-day average.
+7. rsi90_short: short when RSI(2) is over 90 below the 200-day average. Exit after a close below the 5-day average.
+8. down3: three lower closes in a row above the 200-day average. Exit after a close above the 5-day average.
+9. weakclose: close in the bottom 20% of the day's range above the 200-day average. Exit after a close in the top 20%.
+10. breakout20: close above the prior 20-day high. Exit after a close below the prior 10-day low.
+
+Intraday, MU plus the 10 stocks from Test 5, August 3 to November 9 (first 14 days used as warm-up), exit by the close:
+
+11. orb5: break of the first 5-minute range in the direction of that candle, stop 10% of daily average range.
+12. orb5_busy: orb5 only when first 5-minute volume is above its 14-day average.
+13. orb5_top3: orb5 only on the 3 stocks with the highest relative volume that day.
+14. candle5: enter at 9:35 in the direction of the first 5-minute candle, stop at its other side, target 10x the risk.
+15. orb5_fade: after an orb5 break fails back through the level, trade the opposite way, stop 1 daily average range.
+16. lasthalf: at 15:30 follow the move from yesterday's close to 10:00.
+17. noise: every 30 minutes, enter when price is outside its usual 14-day range for that time. Exit at a 30-minute check back inside the band or VWAP.
+
+Costs stay at 0.03% per side. To qualify: at least 100 trades, 95% range above zero, and 95% range above zero against a benchmark (daily: the same stock's average drift for the days held; intraday: the opposite trade). With 17 tries, about one could look good by luck, so results are also checked at a stricter range adjusted for 17 tries. At most the 2 best qualifiers get one look at the last 30% of days.
