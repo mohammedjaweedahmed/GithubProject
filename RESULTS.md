@@ -520,3 +520,17 @@ Trained on 39,078 moments from 325 days (January 2016 plan, first usable day Apr
 Verdict: fail. Before costs it averaged -0.004%, so it had no skill on new days. The link between its predictions and what happened was 0.003 (1 would be perfect). It leaned on the market, chip fund and rate clues more than most others, but they did not make it profitable: in the training years they helped the tree model and hurt the linear one.
 
 Limits: trained on every 7th day, not every day. Two of the 10 extra stocks (LRCX, KLAC) had many thin days left out. The 2 year Treasury yield was not used, only the 10 year and the Fed's rate. Chip demand is measured by the chip fund's price, not by orders. The range is wide, so this rules out a large edge, not a very small one.
+
+## Test 17 plan: what is the shortest holding time that works, written before any result, 2026-12-23
+
+Data: daily prices of the 71 large stocks already downloaded, plus SPY, SMH and the 10 year Treasury yield, 2016 to November 9, 2026. Buy only.
+
+Holding times: same day (open to close), then 1, 2, 3, 5, 10, 20, 40, 60, 120 and 250 trading days. Signal at the close, buy at the next open, 0.03% cost per side.
+
+Logic: (1) no logic, buy any day. (2) Uptrend: above the 200 day average. (3) Dip in an uptrend: 2 day RSI under 10. (4) Winners: top fifth by the past year's gain, leaving out the last month. (5) New 20 day high. (6) Losers: worst fifth over 5 days. (7) Chip demand: SMH beat SPY over 60 days, chip stocks only. (8) Falling rates: 10 year yield lower than 20 days ago.
+
+For each holding time the best logic is picked on 2016 to 2021 by its gain over simply holding the same stock, then checked once on 2022 to November 9, 2026.
+
+A good result needs both, on the check years: 95% range of the average gain above zero after costs, and 95% range of the gain over simply holding the same stock for the same length of time above zero. Ranges resample blocks of days at least twice as long as the holding time, because long holds overlap. "No logic" can only pass the first part.
+
+Known weakness: these are companies that are large today, so any buy and hold gain looks better than it really was. The second part of the pass mark mostly removes that. With 11 holding times, one could pass by luck. Some of these logics were tried before on part of this period.
