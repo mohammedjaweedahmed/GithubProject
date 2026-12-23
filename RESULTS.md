@@ -402,3 +402,11 @@ Also shown: an account run with the repo's limits (3% per trade, half size for t
 Failed. The gain came from owning stocks that rose, not from the timing. Average hold 23.6 trading days, worst trade -29.7%.
 
 Account run with the repo's limits: $10,000 became about $18,454 (average of 20 random orderings, $17,384 to $19,500), biggest drop 20%, 58% invested on average, no interest on cash. Holding SPY became $35,800, biggest drop 34%.
+
+## Forward paper log plan: the current MU rule on new days, written before the first day, 2026-12-23
+
+Rule 4a01b4, unchanged, with the same costs and the same grading. `paper_log.py` stops if any of them change. Signals only, no orders.
+
+First day: December 23, 2026. Each evening after the close, that day's 1 minute prices are graded and added to `paper_log.csv`. Days with missing minutes are retried, and logged days are never changed.
+
+Judged once, at the first evening with at least 100 finished trades and at least 20 days with trades. Pass mark: 95% range above zero after costs. The numbers on the way there are progress, not results. If it fails, the rule is dropped.

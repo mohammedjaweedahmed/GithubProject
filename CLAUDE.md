@@ -30,6 +30,9 @@ The owner is interested in MU, including options. He wants direct, copy and past
 | `trades_replay.json`, `report_replay.html` | Latest replay only. Each replay replaces the one before |
 | `trades_demo.json`, `report_demo.html` | Demo on fake prices |
 | `manual_signals.json` | Signals logged by hand, for example from Edge GEX Lab |
+| `paper_log.py`, `test_paper_log.py` | Daily paper log for the unchanged MU rule, and its tests. Stops if the rule changes |
+| `paper_log.csv` | The log itself. Never edit past days by hand |
+| `RESULTS.md` | Every test so far, plans first, losers included |
 
 ## Commands
 
