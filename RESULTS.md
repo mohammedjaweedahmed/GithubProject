@@ -186,3 +186,12 @@ Pass mark: at least 100 trades, 95% range above zero after costs, and 95% range 
 Also reported, but not part of the pass mark: entry 16 minutes late, results without the 3 best trades, results by quarter, and all breakouts without the busy filter.
 
 Known bias: these stocks were chosen in December 2026 because they are large and heavily traded now, which may flatter the result.
+
+## Test 8 plan: earnings news, written before the Test 7 result
+
+Alpaca's news feed starts on April 29, 2026, so it cannot cover the year. Earnings reports are used instead. All 11 companies report after the close, so the reaction day is the next trading day. Dates come from company and calendar sites, confirmed by unusual volume just after the close.
+
+Period: August 1, 2025 to November 9, 2026. Same breakout rule and costs. Two questions:
+
+A. Skip earnings: busy-stock breakouts without earnings reaction days. Same pass mark as Test 7.
+B. Only earnings: any breakout on an earnings reaction day. At most about 55 trades are possible, so this can only be a lead and cannot pass.
