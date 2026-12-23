@@ -387,3 +387,18 @@ Data: the 69 stocks already downloaded, plus SPY shown separately, 2017 to Decem
 Pass mark: at least 100 trades, 95% range above zero after costs, and 95% range above zero against holding the same stock for the same number of days.
 
 Also shown: an account run with the repo's limits (3% per trade, half size for tactical, 3 new positions a day, 15% cash), choosing at random when there are too many signals, against holding SPY. The $1,200 cap, news and discretionary trades are left out.
+
+## Test 13 results: agentic-trading-desk rules made money but did worse than holding, 2026-12-23
+
+| | Trades | Won | Avg per trade | 95% range | Against holding the same stock | 95% range |
+|---|---|---|---|---|---|---|
+| **69 stocks, Feb 2017 to Dec 2026** | 2387 | 45% | +1.261% | +0.566 to +1.946 | -0.649% | -1.296 to -0.006 |
+| Re-entry only | 2046 | 45% | +1.325% | +0.598 to +2.037 | -0.831% | -1.509 to -0.162 |
+| Tactical rebound only | 341 | 46% | +0.872% | -0.073 to +1.812 | +0.442% | -0.471 to +1.353 |
+| 2022 on | 1231 | 42% | +0.642% | -0.286 to +1.546 | -0.979% | -1.866 to -0.101 |
+| MU | 49 | 53% | +1.560% | -1.958 to +5.154 | -1.120% | -4.548 to +2.346 |
+| SPY | 23 | 74% | +2.568% | -0.083 to +5.549 | +0.008% | -2.360 to +2.584 |
+
+Failed. The gain came from owning stocks that rose, not from the timing. Average hold 23.6 trading days, worst trade -29.7%.
+
+Account run with the repo's limits: $10,000 became about $18,454 (average of 20 random orderings, $17,384 to $19,500), biggest drop 20%, 58% invested on average, no interest on cash. Holding SPY became $35,800, biggest drop 34%.
