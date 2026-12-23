@@ -480,3 +480,25 @@ Also shown: the same moments in a coin flip direction, and entry 16 minutes late
 Pass mark, judged once, on the first evening with at least 100 finished trades over at least 20 days with trades: 95% range (whole days resampled) entirely above zero, and a better average than the coin flip. If that has not happened by April 30, 2027, the result is "not enough trades". No rule, stock or setting changes before then.
 
 Known limits: one snapshot a day, while the program refreshes every minute. Free option quotes are modified by Alpaca. The option quote tool only returns the latest quotes, so those cannot be held to the 16 minute delay; stock prices are, and no trade starts until later. A rough check on December 22 data suggests MU will rarely get an idea, because its dealer activity is far below 1% of its volume.
+
+## Test 16 plan: a learning model for one hour trades, written before any training data was downloaded, 2026-12-23
+
+Question: can a computer model that weighs many clues together predict the next hour well enough to beat costs?
+
+Training data: every 7th trading day from January 2016 to July 11, 2025, 1 minute prices for MU, AAPL, NVDA, TSLA, AMD, AMZN, MSFT, META, GOOGL, NFLX, AVGO, and 10 more large stocks to give it more examples (INTC, QCOM, TXN, LRCX, AMAT, KLAC, ADBE, CRM, BA, JPM). A sample is used because every day would take thousands of downloads.
+
+Unseen test: August 1, 2025 to November 9, 2026, the first 11 stocks, every full day. The model never sees these days. Hand written rules were tried on them before (Tests 1 to 14), so they are new to the model but not to this project. November 10 to December 22, 2026 stays unused.
+
+Decision times: 10:00, 11:00, 12:00, 13:00, 14:00 and 14:59 New York time. Entry at the open of the next bar, exit one hour later, no stop or target, 0.03% cost per side.
+
+Clues, all known at the decision time:
+
+- The stock: moves over the last 15 and 60 minutes, since the open and overnight, distance from VWAP and from the day's high and low, volume so far against normal, daily moves over 1, 5, 20 and 60 days, usual daily range, time of day, day of week, and whether it reported earnings since the last close.
+- The market: SPY today and over 5 and 20 days.
+- Chip demand (owner's idea): the chip fund SMH today and its 5, 20 and 60 day move compared with SPY. This is what investors think of chip demand, not chip orders themselves.
+- Interest rates (owner's idea): the long bond fund TLT today and over 5 and 20 days, and Treasury yields and the Fed's rate if a free source works.
+- Price rises (owner's idea): US inflation, used only from 45 days after the month it covers starts plus one month, so never before it was published. The stock's own rises are in the first group.
+
+Models: a simple linear one and a decision tree one, both predicting the next hour's move. The better one is picked inside the training years only, by predicting each later block of years from earlier ones. The settings are fixed in advance. It trades only its strongest 10% of predictions, with the cutoff also taken from the training years.
+
+Pass mark, judged once: at least 100 trades over 20 days, 95% range (whole days resampled) above zero after costs, and a better average than always buying at the same moments. Entry 16 minutes late, MU alone and the result without the three added groups are shown for information only and cannot turn a fail into a pass.
