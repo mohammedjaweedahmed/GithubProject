@@ -455,3 +455,7 @@ Part 2, search half (August 2025 to January 2026, 11 stocks):
 Only F had a positive average, so it went on. Check half (February to July 2026): 300 trades, 43% won, -0.174%, range -0.367 to +0.028%. Failed.
 
 Data: 67 NFLX days and 1 META day had missing minutes and were left out. Before the run, the same code matched all 123 MU trades of the earlier replay before November 10.
+
+## Forward paper log stopped before its first day, 2026-12-23
+
+Turned off with the owner's agreement, because Test 14 gave the answer sooner: rule 4a01b4 failed on 475 unseen MU trades. No days were logged. `paper_log.py` is kept in case a later rule needs it.
