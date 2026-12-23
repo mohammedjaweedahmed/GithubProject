@@ -293,3 +293,39 @@ Rule E: when profit beats the forecast in an after-close report, short at the ne
 Data: the same 11 companies, reports from January 2016 to October 2023, not looked at before for this rule. Profit forecasts only, because sales forecasts were less reliable. One run.
 
 Pass mark: at least 100 trades, 95% range above zero after costs, and 95% range above zero against SPY. If it passes, it still needs new live days. If it fails, it is dropped.
+
+## Test 10 results: forecasts explain some of the overnight move, but following them failed, 2026-12-23
+
+Profit forecasts usable for all 143 reports, sales forecasts for 119 after the data rule. Companies beat on profit 85% of the time and on sales 88% of the time.
+
+Link with the move against SPY (0 none, 1 perfect, 95% range in brackets):
+
+| Figure | Overnight gap | Open to close | 5 days | 20 days |
+|---|---|---|---|---|
+| Sales surprise | +0.29 (+0.11 to +0.44) | -0.14 (-0.33 to +0.06) | -0.07 (-0.27 to +0.13) | -0.20 (-0.40 to -0.01) |
+| Profit surprise | +0.27 (+0.11 to +0.43) | -0.07 (-0.23 to +0.10) | -0.07 (-0.23 to +0.10) | -0.08 (-0.24 to +0.08) |
+| Sales surprise beyond the usual | +0.18 (-0.02 to +0.37) | -0.14 (-0.34 to +0.06) | -0.01 (-0.21 to +0.20) | -0.17 (-0.36 to +0.03) |
+| Profit surprise beyond the usual | +0.20 (+0.02 to +0.37) | -0.02 (-0.19 to +0.14) | +0.07 (-0.09 to +0.23) | +0.06 (-0.11 to +0.22) |
+
+All four together explain 16% of the overnight moves, and 7% on reports left out of the fit.
+
+| Rule | Hold | Trades | Won | Avg per trade | 95% range |
+|---|---|---|---|---|---|
+| C. Buy a double beat, short a double miss | 1 day | 102 | 30% | -1.154% | -1.743 to -0.541 |
+| C | 5 days | 101 | 48% | -0.822% | -1.942 to +0.246 |
+| C | 20 days | 101 | 49% | +0.905% | -1.469 to +3.126 |
+| D. Buy a double beat that gapped down 3% or more | 1 day | 27 | 26% | -0.769% | -1.601 to -0.040 |
+| D | 5 days | 26 | 50% | -0.053% | -2.147 to +1.950 |
+| D | 20 days | 26 | 50% | +1.179% | -3.061 to +5.172 |
+
+Both failed. Of 95 double beats, 56 opened higher and 27 fell 3% or more overnight.
+
+## Test 11 results: fading a beat did not pass on older reports, 2026-12-23
+
+| Short at the open after the report, cover at the close | Trades | Won | Avg per trade | 95% range | Against SPY | 95% range |
+|---|---|---|---|---|---|---|
+| Where it was found, November 2023 to December 2026 | 122 | 66% | +0.714% | +0.108 to +1.320 | +0.520% | -0.010 to +1.052 |
+| Unseen, January 2016 to October 2023 (the test) | 264 | 59% | +0.432% | -0.090 to +0.922 | +0.399% | -0.071 to +0.833 |
+| Unseen, all after-close reports, beat or miss (not in the plan) | 343 | 59% | +0.379% | -0.039 to +0.801 | +0.379% | +0.022 to +0.733 |
+
+It did not meet the pass mark, so it is not a signal. It did keep the same direction on unseen reports, which no other rule here has done as clearly. The worst single trade lost 25.1%. Shorting costs and wider spreads just after the open are not included. All 238 report dates that could be checked matched the SEC.
