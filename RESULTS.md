@@ -534,3 +534,27 @@ For each holding time the best logic is picked on 2016 to 2021 by its gain over 
 A good result needs both, on the check years: 95% range of the average gain above zero after costs, and 95% range of the gain over simply holding the same stock for the same length of time above zero. Ranges resample blocks of days at least twice as long as the holding time, because long holds overlap. "No logic" can only pass the first part.
 
 Known weakness: these are companies that are large today, so any buy and hold gain looks better than it really was. The second part of the pass mark mostly removes that. With 11 holding times, one could pass by luck. Some of these logics were tried before on part of this period.
+
+## Test 17 results: no logic beat simply holding, but longer holds made money, 2026-12-23
+
+71 large stocks, check years 2022 to November 9, 2026, after costs. "Edge" is the gain over holding the same stock for the same length of time.
+
+| Hold (trading days) | Logic picked on 2016 to 2021 | Avg profit (95%) | Edge (95%) | Pass | No logic, any day (95%) |
+|---|---|---|---|---|---|
+| Same day | Dip in uptrend | -0.02% (-0.11 to +0.08) | +0.00% (-0.09 to +0.09) | No | -0.02% (-0.07 to +0.03) |
+| 1 | Losers | +0.01% (-0.07 to +0.09) | +0.01% (-0.08 to +0.09) | No | +0.01% (-0.06 to +0.06) |
+| 2 | Losers | +0.11% (-0.05 to +0.26) | +0.04% (-0.12 to +0.19) | No | +0.07% (-0.05 to +0.19) |
+| 3 | Losers | +0.21% (-0.01 to +0.42) | +0.06% (-0.15 to +0.28) | No | +0.14% (-0.04 to +0.31) |
+| 5 | Losers | +0.35% (+0.00 to +0.70) | +0.07% (-0.28 to +0.42) | No | +0.28% (-0.02 to +0.55) |
+| 10 | Losers | +0.72% (+0.05 to +1.33) | +0.09% (-0.59 to +0.71) | No | +0.62% (+0.05 to +1.22) |
+| 20 | Losers | +1.67% (+0.60 to +2.80) | +0.26% (-0.79 to +1.42) | No | +1.38% (+0.39 to +2.53) |
+| 40 | Chip demand | +8.33% (+2.04 to +14.30) | +2.08% (-4.20 to +8.06) | No | +2.96% (+1.05 to +4.98) |
+| 60 | Chip demand | +12.52% (+2.74 to +20.52) | +2.87% (-6.91 to +10.87) | No | +4.62% (+1.44 to +7.28) |
+| 120 | Chip demand | +29.05% (+9.87 to +46.44) | +5.74% (-13.45 to +23.13) | No | +10.49% (+5.65 to +14.38) |
+| 250 | Chip demand | +63.37% (+32.39 to +111.53) | +3.54% (-27.43 to +51.70) | No | +26.34% (+23.97 to +28.52) |
+
+SPY, bought at the open on any day, 2016 to November 9, 2026: same day won 49%, avg -0.04%; 5 days 60%, +0.24%; 10 days 64%, +0.55%; 20 days 70%, +1.19%; 60 days 79%, +3.67%; 120 days 81%, +7.40%; 250 days 87%, +15.81%. Worst cases: -5%, -16%, -23%, -30%, -29%, -22%, -20%.
+
+Verdict: no logic passed at any holding time. The profit came from being in a rising market. Ten trading days is the shortest hold where buying these stocks on any day had a 95% range above zero in the check years. Chip demand is the best lead: it had the largest edge in both periods at 40 days and longer, but its range still includes zero and chip stocks boomed in these years.
+
+Limits: long holds overlap, so there are few truly separate 120 and 250 day periods, and those ranges are less reliable. The market mostly rose in this period. The 71 companies are today's large ones, which flatters every profit figure except the edge.
