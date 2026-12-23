@@ -428,3 +428,30 @@ G. Busy breakout: close beyond the day's high or low so far, with volume so far 
 H. Stretch fade: price at least half the usual range away from VWAP, trade back toward it.
 
 Search half: August 2025 to January 2026. Only the rule with the highest lower end of its 95% range, with at least 100 trades and a positive average, goes on. Check half: February to July 2026, that one rule, once. Pass mark: 95% range above zero. If none has a positive average, nothing goes on.
+
+## Test 14 results: no one hour rule passed, 2026-12-23
+
+Part 1, the current MU rule on an unseen year (August 2025 to July 2026):
+
+| Stocks | Trades | Won | Avg per trade | 95% range | Before costs | If 16 min late |
+|---|---|---|---|---|---|---|
+| **MU (the test)** | 475 | 44% | -0.013% | -0.095 to +0.075% | +0.047% | -0.030% |
+| Other 10 stocks | 4553 | 42% | -0.048% | -0.067 to -0.028% | +0.012% | -0.045% |
+
+Failed. The +0.079% seen from August to December 2026 did not show up on the year before.
+
+Part 2, search half (August 2025 to January 2026, 11 stocks):
+
+| Rule | Trades | Won | Avg per trade | 95% range | Before costs |
+|---|---|---|---|---|---|
+| B. Last hour | 1296 | 41% | -0.054% | -0.086 to -0.023% | +0.006% |
+| C. First hour follow | 363 | 48% | -0.008% | -0.132 to +0.125% | +0.052% |
+| D. First hour fade | 363 | 45% | -0.097% | -0.216 to +0.016% | -0.037% |
+| E. Gap follow | 218 | 44% | -0.080% | -0.244 to +0.094% | -0.020% |
+| F. Gap fade | 224 | 50% | +0.006% | -0.183 to +0.216% | +0.066% |
+| G. Busy breakout | 269 | 46% | -0.051% | -0.161 to +0.048% | +0.009% |
+| H. Stretch fade | 951 | 46% | -0.044% | -0.119 to +0.028% | +0.016% |
+
+Only F had a positive average, so it went on. Check half (February to July 2026): 300 trades, 43% won, -0.174%, range -0.367 to +0.028%. Failed.
+
+Data: 67 NFLX days and 1 META day had missing minutes and were left out. Before the run, the same code matched all 123 MU trades of the earlier replay before November 10.
