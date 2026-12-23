@@ -139,3 +139,38 @@ Intraday, MU plus the 10 stocks from Test 5, August 3 to November 9 (first 14 da
 17. noise: every 30 minutes, enter when price is outside its usual 14-day range for that time. Exit at a 30-minute check back inside the band or VWAP.
 
 Costs stay at 0.03% per side. To qualify: at least 100 trades, 95% range above zero, and 95% range above zero against a benchmark (daily: the same stock's average drift for the days held; intraday: the opposite trade). With 17 tries, about one could look good by luck, so results are also checked at a stricter range adjusted for 17 tries. At most the 2 best qualifiers get one look at the last 30% of days.
+
+## Test 6 results: none of the 17 qualified, 2026-12-23
+
+The two original papers were opened after the plan was written, and their rules match it. One bug was fixed after the first run: rsi10_stop could re-enter before its previous trade had stopped out. That row is the corrected one (it was +0.088%, edge -0.101%).
+
+"Edge" is the result against the benchmark in the plan. All figures are after costs, first 70% of days.
+
+Daily, 30 stocks:
+
+| Idea | Trades | Won | Avg per trade | 95% range | Edge | Edge 95% range |
+|---|---|---|---|---|---|---|
+| rsi10 | 1408 | 65% | +0.255% | -0.016 to +0.500 | +0.009% | -0.269 to +0.263 |
+| rsi5 | 730 | 67% | +0.374% | +0.023 to +0.694 | +0.130% | -0.230 to +0.462 |
+| rsi10_stop | 1607 | 64% | +0.206% | -0.005 to +0.412 | +0.016% | -0.193 to +0.220 |
+| rsi10_5day | 1523 | 54% | +0.148% | -0.136 to +0.426 | -0.166% | -0.450 to +0.112 |
+| rsi10_calm | 851 | 66% | +0.324% | +0.080 to +0.545 | +0.082% | -0.173 to +0.313 |
+| rsi10_mktup | 1240 | 66% | +0.291% | -0.008 to +0.561 | +0.043% | -0.267 to +0.322 |
+| rsi90_short | 731 | 59% | -0.041% | -0.473 to +0.437 | +0.204% | -0.220 to +0.673 |
+| down3 | 1550 | 66% | +0.271% | +0.049 to +0.487 | +0.041% | -0.188 to +0.266 |
+| weakclose | 3823 | 63% | +0.256% | +0.070 to +0.434 | -0.006% | -0.192 to +0.173 |
+| breakout20 | 857 | 45% | +1.288% | +0.315 to +2.240 | -0.458% | -1.295 to +0.381 |
+
+Intraday, MU plus 10 stocks, 56 days after warm-up:
+
+| Idea | Trades | Won | Avg per trade | 95% range | Edge | Edge 95% range | 16 min late |
+|---|---|---|---|---|---|---|---|
+| orb5 | 509 | 18% | +0.020% | -0.126 to +0.235 | +0.070% | -0.023 to +0.192 | -0.051% |
+| orb5_busy | 183 | 17% | +0.152% | -0.163 to +0.624 | +0.115% | -0.079 to +0.381 | +0.013% |
+| orb5_top3 | 125 | 18% | +0.225% | -0.142 to +0.744 | +0.174% | -0.040 to +0.460 | +0.037% |
+| candle5 | 615 | 36% | +0.030% | -0.133 to +0.244 | +0.061% | -0.061 to +0.211 | -0.025% |
+| orb5_fade | 466 | 45% | -0.182% | -0.335 to -0.019 | -0.116% | -0.267 to +0.042 | -0.169% |
+| lasthalf | 616 | 38% | -0.112% | -0.167 to -0.058 | -0.052% | -0.107 to +0.002 | -0.133% |
+| noise | 485 | 34% | -0.029% | -0.145 to +0.094 | +0.031% | -0.085 to +0.154 | -0.035% |
+
+Nothing was run on the last 30% of days. Best lead, not proven: orb5_top3.
