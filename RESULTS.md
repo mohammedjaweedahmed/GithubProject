@@ -361,3 +361,17 @@ Failed. The range tops out at +0.186%, well below the +0.379% and +0.432% seen o
 Data: 108 reports were dropped by the volume rule, 41 were not after the close and 22 had no matching results filing. That volume rule uses the next day's volume, so it is data cleaning and could not be used live. EA stopped trading in August 2026. Before the run, the same code gave +0.368% on the 226 reports it could build for the first 11 companies, in line with Test 11.
 
 As planned, this is the last earnings trade to be tried.
+
+## Comparison with buy and hold, 2026-12-23
+
+$10,000 start, whole account on each trade, gains reinvested, 0.03% cost per side. Same-day trades share the money equally. No taxes, stock borrowing cost or interest on idle cash. Holding includes dividends. Biggest drop is from a previous high, measured on closes, or at the end of each trade or day for day trades.
+
+| Rule | Period | Rule ended at | Biggest drop | Holding ended at | Biggest drop |
+|---|---|---|---|---|---|
+| Current MU rule (171 trades) | Aug 3 to Dec 22, 2026 | $11,329 | -12% | MU $9,837, SPY $9,773 | MU -46%, SPY -12% |
+| Dip-buying on MU (50 trades) | Oct 2016 to Sep 5, 2023 | $19,051 | -18% | MU $41,918, SPY $23,501 | MU -54%, SPY -34% |
+| Dip-buying on SPY (51 trades) | Oct 2016 to Sep 5, 2023 | $10,995 | -15% | SPY $23,501 | -34% |
+| Busy-stock breakout (681 trades) | Aug 2025 to Nov 9, 2026 | $11,769 | -8% | SPY $12,174, all 11 stocks $18,348 | SPY -9%, all 11 -27% |
+| Earnings short, 40 companies (1590 trades) | Jan 2016 to Dec 21, 2026 | $6,172 | -65% | SPY $43,086 | -34% |
+
+Only the current MU rule finished ahead, over under five months when MU and SPY both fell. Three trades made almost all of its profit and its 95% range includes zero, so this is not evidence of an edge. The dip rule was in the market about 10% of days. The dip test stops in September 2023 to keep its last 30% of days unused. MU and the 11 stocks were picked knowing they are big today, which flatters holding them. SPY is the fairer yardstick.
