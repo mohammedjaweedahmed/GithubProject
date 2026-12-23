@@ -329,3 +329,19 @@ Both failed. Of 95 double beats, 56 opened higher and 27 fell 3% or more overnig
 | Unseen, all after-close reports, beat or miss (not in the plan) | 343 | 59% | +0.379% | -0.039 to +0.801 | +0.379% | +0.022 to +0.733 |
 
 It did not meet the pass mark, so it is not a signal. It did keep the same direction on unseen reports, which no other rule here has done as clearly. The worst single trade lost 25.1%. Shorting costs and wider spreads just after the open are not included. All 238 report dates that could be checked matched the SEC.
+
+## Test 12 plan: fading earnings on 40 new companies, written before fetching any data, 2026-12-23
+
+Rule: after every quarterly report released after the close, beat or miss, short at the next open and cover at that day's close. 0.03% cost per side.
+
+Test 11 failed and that version is dropped for the first 11 companies. This is a new test on companies not used for any earnings test. It is the last earnings trade to be tried.
+
+Companies, chosen because they are large and normally report after the close: INTC CSCO ORCL QCOM TXN IBM ADBE CRM INTU AMAT LRCX KLAC NKE SBUX ROST GILD AMGN V PYPL EBAY BKNG EXPE ISRG ADSK NOW WDAY PANW FTNT SNPS CDNS MCHP WDC HPQ NTAP EA TTWO VRTX CMG ULTA FDX.
+
+Period: January 2016 to December 21, 2026. Dates and times come from SEC filings: the last results filing (8-K item 2.02) at or before each 10-Q or 10-K, within 45 days, accepted at 4 pm New York time or later. A report is dropped if more shares traded on the filing day than on the next day, because the news was probably out earlier.
+
+Pass mark: at least 100 trades, 95% range above zero after costs, and 95% range above zero against SPY. Ranges resample whole months. One run.
+
+Also reported, not part of the pass mark: the same with costs of 0.10% per side, ordinary days for the same stocks, each half of the period, and the worst trades.
+
+Known bias: only companies that still trade today are included.
