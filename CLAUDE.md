@@ -32,6 +32,9 @@ The owner is interested in MU, including options. He wants direct, copy and past
 | `manual_signals.json` | Signals logged by hand, for example from Edge GEX Lab |
 | `paper_log.py`, `test_paper_log.py` | Daily paper log for the unchanged MU rule, and its tests. Stops if the rule changes |
 | `paper_log.csv` | The log itself. Never edit past days by hand |
+| `gex_log.py`, `test_gex_log.py` | Daily forward test of Edge GEX Lab's trade ideas on 11 stocks (Test 15), and its tests. Stops if its rules change |
+| `gex_ideas.csv`, `gex_trades.csv` | Its ideas and graded trades. Never edit past rows by hand |
+| `market_days.csv` | Trading days and closing times to April 30, 2027, used by `gex_log.py` |
 | `RESULTS.md` | Every test so far, plans first, losers included |
 
 ## Commands

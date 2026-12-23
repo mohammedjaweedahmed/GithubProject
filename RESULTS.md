@@ -459,3 +459,24 @@ Data: 67 NFLX days and 1 META day had missing minutes and were left out. Before 
 ## Forward paper log stopped before its first day, 2026-12-23
 
 Turned off with the owner's agreement, because Test 14 gave the answer sooner: rule 4a01b4 failed on 475 unseen MU trades. No days were logged. `paper_log.py` is kept in case a later rule needs it.
+
+## Test 15 plan: Edge GEX Lab's trade ideas, forward test, written before the first day, 2026-12-23
+
+Question: do the trade ideas of [Edge GEX Lab](https://github.com/simonro/Edge-GEX-Lab) make money after costs with a one hour limit? Its author calls them untested, and no track record was found. Past options data needs a paid plan, so this runs forward only. No orders are placed.
+
+Stocks: MU, AAPL, NVDA, TSLA, AMD, AMZN, MSFT, META, GOOGL, NFLX, AVGO.
+
+Each morning, soon after 10:09 New York time, `gex_log.py` runs the program's own unchanged code (version d606559) on Alpaca option quotes and open interest from the options clearing house. The stock price is the last full 1 minute bar before the newest option quote. Ideas are saved and pushed before they can trade. The program's own limits stay on: it gives no idea when dealer activity is under 1% of daily volume, when calls and puts largely cancel out, or when data is old or incomplete.
+
+The program gives an entry zone, stop and target but not an exact trigger, so these rules were fixed in advance:
+
+- Break ideas: a 1 minute bar closes past the far edge of the entry zone, and the bar before it had not.
+- Fade ideas: a bar touches the entry zone and closes back in the trade direction. Off for the day if the stop price trades first.
+- Entry is the open of the next bar. No signal before 11:00, before the ideas were saved, or in the last hour of the day.
+- Program's stop and first target, one hour at most, 0.03% cost per side. Stop and target in one bar counts as a stop. Each idea trades at most once a day.
+
+Also shown: the same moments in a coin flip direction, and entry 16 minutes late.
+
+Pass mark, judged once, on the first evening with at least 100 finished trades over at least 20 days with trades: 95% range (whole days resampled) entirely above zero, and a better average than the coin flip. If that has not happened by April 30, 2027, the result is "not enough trades". No rule, stock or setting changes before then.
+
+Known limits: one snapshot a day, while the program refreshes every minute. Free option quotes are modified by Alpaca. The option quote tool only returns the latest quotes, so those cannot be held to the 16 minute delay; stock prices are, and no trade starts until later. A rough check on December 22 data suggests MU will rarely get an idea, because its dealer activity is far below 1% of its volume.
