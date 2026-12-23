@@ -49,3 +49,26 @@ Pass mark, fixed before looking: at least 50 trades and a 95% range entirely abo
 Definitions: calm or wild means the first 30 minute range is under 0.7 or over 1.5 times the median of the previous 10 days. Breakout means a close crossing the high or low of the first 30 minutes. Fade means a close crossing 6 ATR away from VWAP, traded back toward it.
 
 No idea was run on the last 30% of days. The rule in the script was not changed.
+
+## Test 3: volume and spread signals from "Master the Markets". Not passed, 2026-12-23
+
+Signals from Tom Williams' book, turned into exact rules on 5 minute bars before looking at results. Volume and spread are compared with the previous 30 bars. "Recent" means the last 12 bars (one hour). Entry is the next 1 minute open. Stops, targets, hold time and costs unchanged. Same pass mark as Test 2, first 70% of days only.
+
+| Signal | Side | Exact rule |
+|---|---|---|
+| Up-thrust | Short | New 1 hour high, spread and volume at least 1.5x average, close in the bottom quarter |
+| Stopping volume | Long | New 1 hour low, spread and volume at least 1.5x average, close in the top half, next bar up |
+| No demand | Short | Up bar, spread at most 0.75x average, volume below the previous two bars, close not near the high, recent weakness and no recent strength |
+| Test | Long | Dips below the previous low, closes in the top quarter, volume below average and below the previous two bars, recent strength and no recent weakness |
+
+Recent weakness is an up bar on at least 1.5x volume followed by a down bar. Recent strength is the reverse.
+
+| Signal | MU trades | MU avg | SPY trades | SPY avg |
+|---|---|---|---|---|
+| Up-thrust | 11 | -0.113% | 12 | -0.029% |
+| Stopping volume | 12 | -0.502% | 10 | -0.175% |
+| No demand | 12 | -0.345% | 12 | -0.073% |
+| Test | 9 | +0.272% | 11 | -0.054% |
+| All four together | 42 | -0.169% (-0.381 to +0.071%) | 42 | -0.084% (-0.136 to -0.026%) |
+
+Too few trades to judge any single signal. Together they lost on both symbols. This tests one mechanical intraday version, not the book's discretionary reading of daily and weekly charts. Not run on the last 30% of days.
