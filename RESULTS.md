@@ -375,3 +375,15 @@ $10,000 start, whole account on each trade, gains reinvested, 0.03% cost per sid
 | Earnings short, 40 companies (1590 trades) | Jan 2016 to Dec 21, 2026 | $6,172 | -65% | SPY $43,086 | -34% |
 
 Only the current MU rule finished ahead, over under five months when MU and SPY both fell. Three trades made almost all of its profit and its 95% range includes zero, so this is not evidence of an edge. The dip rule was in the market about 10% of days. The dip test stops in September 2023 to keep its last 30% of days unused. MU and the 11 stocks were picked knowing they are big today, which flatters holding them. SPY is the fairer yardstick.
+
+## Test 13 plan: rules from the public repo Oft3r/agentic-trading-desk, written before any result, 2026-12-23
+
+The repo's README says the framework "has not been backtested". Its own `score.py` and `indicators.py` (commit 2cdfe07) are used unchanged, on the last 290 closes each day, as the repo does.
+
+Rule: when flat, buy at the next open after RE-ENTRY or TACTICAL REBOUND. When holding, sell the whole position at the next open after EXIT / TRIM or EXIT. The macro score never changes the action in the code, so it is left out. 0.03% cost per side.
+
+Data: the 69 stocks already downloaded, plus SPY shown separately, 2017 to December 22, 2026. One run, nothing tuned.
+
+Pass mark: at least 100 trades, 95% range above zero after costs, and 95% range above zero against holding the same stock for the same number of days.
+
+Also shown: an account run with the repo's limits (3% per trade, half size for tactical, 3 new positions a day, 15% cash), choosing at random when there are too many signals, against holding SPY. The $1,200 cap, news and discretionary trades are left out.
