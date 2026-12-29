@@ -33,3 +33,18 @@ day,symbol,made_at,as_of,spot,environment,idea,side,zone_low,zone_high,stop,targ
 2026-12-28,GOOGL,2026-12-28T15:28:18+00:00,2026-12-28T10:10:23-05:00,288.1,mean_reversion,fade_put,long,287.5,288.1,286.69,292.5,
 2026-12-28,NFLX,2026-12-28T15:28:18+00:00,2026-12-28T10:10:43-05:00,64.66,mixed,none,,,,,,GEX influence is low for NFLX today (hedging is 0.66% of daily dollar volume per 1% move): levels are for reference only.
 2026-12-28,AVGO,2026-12-28T15:28:18+00:00,2026-12-28T10:10:16-05:00,396.65,mixed,none,,,,,,No trade setups from this map right now: only 96.02% of the |GEX| within 5% of spot is usable (the capture gate needs 98%). Levels are for reference only.
+2026-12-29,MU,2026-12-29T15:27:20+00:00,2026-12-29T10:09:55-05:00,730.72,mixed,none,,,,,,GEX influence is low for MU today (hedging is 0.26% of daily dollar volume per 1% move): levels are for reference only.
+2026-12-29,AAPL,2026-12-29T15:27:20+00:00,2026-12-29T10:09:49-05:00,343.9,mean_reversion,fade_call,short,343.9,345.0,345.63,341.0,
+2026-12-29,AAPL,2026-12-29T15:27:20+00:00,2026-12-29T10:09:49-05:00,343.9,mean_reversion,fade_put,long,340.0,341.58,339.37,345.0,
+2026-12-29,NVDA,2026-12-29T15:27:20+00:00,2026-12-29T10:09:48-05:00,141.29,mixed,none,,,,,,GEX influence is low for NVDA today (hedging is 0.95% of daily dollar volume per 1% move): levels are for reference only.
+2026-12-29,TSLA,2026-12-29T15:27:20+00:00,2026-12-29T10:09:49-05:00,387.86,mean_reversion,none,,,,,,No trade setups from this map right now No setup at the call wall: no map level sits 3.6 or more beyond the entry for a target No setup on a loss of the gamma flip: no map level sits 3.6 or more beyond the entry for a target
+2026-12-29,AMD,2026-12-29T15:27:20+00:00,2026-12-29T10:09:48-05:00,479.8,mixed,none,,,,,,GEX influence is low for AMD today (hedging is 0.89% of daily dollar volume per 1% move): levels are for reference only.
+2026-12-29,AMZN,2026-12-29T15:27:20+00:00,2026-12-29T10:09:48-05:00,273.44,mean_reversion,fade_call,short,273.48,275.0,275.61,270.0,
+2026-12-29,AMZN,2026-12-29T15:27:20+00:00,2026-12-29T10:09:48-05:00,273.44,mean_reversion,fade_put,long,270.0,271.52,269.39,275.0,
+2026-12-29,MSFT,2026-12-29T15:27:20+00:00,2026-12-29T10:09:48-05:00,461.24,mixed,none,,,,,,GEX influence is low for MSFT today (hedging is 0.5% of daily dollar volume per 1% move): levels are for reference only.
+2026-12-29,META,2026-12-29T15:27:20+00:00,2026-12-29T10:09:48-05:00,726.97,mean_reversion,fade_call,short,734.3,740.0,742.28,725.0,
+2026-12-29,META,2026-12-29T15:27:20+00:00,2026-12-29T10:09:48-05:00,726.97,mean_reversion,fade_put,long,720.0,725.7,717.72,740.0,
+2026-12-29,GOOGL,2026-12-29T15:27:20+00:00,2026-12-29T10:09:49-05:00,288.12,mean_reversion,fade_call,short,292.99,295.0,295.81,290.0,
+2026-12-29,GOOGL,2026-12-29T15:27:20+00:00,2026-12-29T10:09:49-05:00,288.12,mean_reversion,fade_put,long,285.0,287.01,284.19,290.0,
+2026-12-29,NFLX,2026-12-29T15:27:20+00:00,2026-12-29T10:09:55-05:00,64.36,mixed,none,,,,,,GEX influence is low for NFLX today (hedging is 0.46% of daily dollar volume per 1% move): levels are for reference only.
+2026-12-29,AVGO,2026-12-29T15:27:20+00:00,2026-12-29T10:09:49-05:00,403.68,mean_reversion,none,,,,,,No trade setups from this map right now No setup at the call wall: no map level sits 4.24 or more beyond the entry for a target No setup at the put wall: no map level sits 4.24 or more beyond the entry for a target No setup on a loss of the gamma flip: no map level sits 4.24 or more beyond the entry
