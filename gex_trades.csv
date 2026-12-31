@@ -17,3 +17,4 @@ day,symbol,idea,time,side,status,entry,stop,target,exit,exit_time,pct,flip_pct,l
 2026-12-30,AMZN,fade_call,,short,not triggered,,275.58,272.5,,,,,
 2026-12-30,MSFT,fade_put,,long,not triggered,,463.78,470.0,,,,,
 2026-12-30,META,breakout,,long,not triggered,,712.79,725.0,,,,,
+2026-12-31,AMZN,fade_put,,long,not triggered,,269.43,275.0,,,,,
